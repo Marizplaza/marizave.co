@@ -1,0 +1,50 @@
+background {
+        background-color: #000000; /* Light pink shade */      
+        }
+
+h1 {
+    color: #ffcc80;
+    font-size: 2.5em;
+    text-align: center;
+    margin-top: 20px;
+    }
+
+h2 {
+    color: #ea80ff;
+    font-size: 2em;
+    text-align: center;
+    margin-top: 20px;
+    }
+
+p {
+    color: #f1cd4d;
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin: 10px 0;
+    }   
+
+.category {
+    color: #4cca41;
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin: 10px 0;
+    }
+
+button {
+            background-color: #edb1f3;
+            color: #302526;
+            border: 1px solid #302526;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+            padding: 10px 20px;
+            border-radius: 5px;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            display: inline-block;
+
+        }
+
+    
+    
