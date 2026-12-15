@@ -1,50 +1,323 @@
-background {
-        background-color: #000000; /* Light pink shade */      
-        }
 
-h1 {
-    color: #ffcc80;
-    font-size: 2.5em;
+/* =================================
+   MARIZAVE Co. - MAIN STYLESHEET
+   ================================= */
+
+/* 1. GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #FFF9F5;
+    color: #75434C;
+    line-height: 1.7;
+}
+
+/* 2. HEADER AND LOGO */
+
+.header {
+    background-color: #FFF9F5;
+    padding: 25px 20px;
     text-align: center;
-    margin-top: 20px;
-    }
+}
 
-h2 {
-    color: #ea80ff;
-    font-size: 2em;
+.logo img {
+    width: 350px;
+    max-width: 90%;
+    height: auto;
+}
+
+/* 3. NAVIGATION MENU */
+
+nav {
+    background-color: #E8C7CA;
+    padding: 15px;
     text-align: center;
-    margin-top: 20px;
-    }
+}
 
-p {
-    color: #f1cd4d;
-    font-size: 1.2em;
-    line-height: 1.6;
-    margin: 10px 0;
-    }   
+nav a {
+    text-decoration: none;
+    color: #75434C;
+    font-weight: bold;
+    padding: 10px 15px;
+    display: inline-block;
+    transition: 0.3s;
+}
 
-.category {
-    color: #4cca41;
-    font-size: 1.2em;
-    line-height: 1.6;
-    margin: 10px 0;
-    }
+nav a:hover {
+    background-color: #A65D68;
+    color: white;
+    border-radius: 20px;
+}
+
+/* 4. BUTTON DESIGN */
 
 button {
-            background-color: #edb1f3;
-            color: #302526;
-            border: 1px solid #302526;
-            padding: 10px 20px;
-            margin: 5px;
-            cursor: pointer;
-            padding: 10px 20px;
-            border-radius: 5px;
-            align-items: center;
-            display: flex;
-            flex-direction: column;
-            display: inline-block;
+    background-color: #A65D68;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    margin: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
 
-        }
+button a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
 
-    
-    
+button:hover {
+    background-color: #75434C;
+    transform: translateY(-3px);
+}
+
+/* 5. HERO SECTION */
+
+.hero {
+    background: linear-gradient(
+        rgba(117, 67, 76, 0.35),
+        rgba(117, 67, 76, 0.35)
+    ), url("images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 450px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* 6. CATEGORY SECTION */
+
+.categories {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.categories h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.categories button {
+    min-width: 150px;
+}
+
+/* 7. FEATURED PRODUCTS */
+
+.featured.products {
+    padding: 60px 20px;
+    background-color: #F8EDEE;
+    text-align: center;
+}
+
+.featured.products h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.product {
+    display: inline-block;
+    vertical-align: top;
+    background-color: white;
+    width: 260px;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(117, 67, 76, 0.12);
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(117, 67, 76, 0.2);
+}
+
+.product img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.product h3 {
+    margin: 12px 0;
+}
+
+.product a {
+    color: #A65D68;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.product p {
+    margin: 10px 0;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* 8. GENERAL CONTENT SECTIONS */
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+section p {
+    margin-bottom: 15px;
+}
+
+/* 9. COMING SOON SECTION */
+
+.coming-soon {
+    background-color: #E8C7CA;
+    padding: 60px 20px;
+}
+
+.coming-soon a,
+.product-reviews a,
+.location a {
+    color: #75434C;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.coming-soon a:hover,
+.product-reviews a:hover,
+.location a:hover {
+    color: #A65D68;
+}
+
+/* 10. HOW TO ORDER */
+
+.how-to-order {
+    background-color: #FFF9F5;
+}
+
+/* 11. PRODUCT REVIEWS */
+
+.product-reviews {
+    background-color: #F8EDEE;
+}
+
+/* 12. LOCATION */
+
+.location {
+    background-color: #FFF9F5;
+}
+
+/* 13. FOOTER */
+
+footer {
+    background-color: #75434C;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+footer h2 {
+    margin-bottom: 5px;
+}
+
+footer button {
+    background-color: #E8C7CA;
+}
+
+footer button a {
+    color: #75434C;
+}
+
+footer button:hover {
+    background-color: white;
+}
+
+footer p {
+    margin-top: 12px;
+}
+
+/* 14. RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .product {
+        width: 90%;
+        max-width: 320px;
+    }
+
+    .logo img {
+        width: 260px;
+    }
+
+    nav a {
+        padding: 8px;
+    }
+}
+
+
+
+/* FIX: PRODUCT CATEGORY GRID */
+
+.category-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+.category-card {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    background-color: #F8EDEE;
+    border: 1px solid #E8C7CA;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+}
