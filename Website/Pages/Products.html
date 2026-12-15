@@ -4,17 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MARIZAVE Co. |  All Products</title>
-    <link rel="stylesheet" href="style.css"> <! Link to the external CSS file for styling the webpage -->
+    <link rel="stylesheet" href="style.css"> <!-- Link to the external CSS file for styling the webpage -->
 </head>
 
 <body>
-    <header>
+    
+    <header class=""products-header>
+
         <div class="logo">  
            <h1>MARIZAVE Co. | All Products</h1> 
         </div>
         
     </header>
-        <nav> <!-- Navigation menu with links to different pages of the website --> 
+
+
+        <!-- Navigation menu with links to different pages of the website --> 
+        <nav> 
 
             <a href="index.html">Home</a></li>
             <a href="products.html">Products</a></li>
@@ -25,57 +30,141 @@
             <a href="orderaddtocart.html">How To Order</a></li> 
 
         </nav>
+
+
         
-    <div class="product-catalog">
+    <center>    
+    <main class="product-catalog">
+
+
+        <h2>Our Beauty Collection</h2>
+
+        <p class="catalog-description">
+            Discover beauty essentials made to complement
+            your everyday glow. Find your favorites at MARIZAVE Co.
+        </p>
+
+        <section>
         <h2>Product Catalog</h2>
-        <nav> <! Navigation menu with links to different pages of the website --> 
-            <ul>
-                <li><a href="Lippies.html">Lippies</a></li>
-                <li><a href="Makeup.html">Makeup</a></li>
-                <li><a href="Skincare.html">Skincare</a></li>
-                <li><a href="Haircare.html">Haircare</a></li>
-            </ul> 
+        <nav> <!--- Navigation menu with links to different pages of the website --> 
+            
+                <br/><a href="Lippies.html">Lippies</a>
+                <br/><a href="Makeup.html">Makeup</a>
+                <br/><a href="Skincare.html">Skincare</a>
+                <br/><a href="Haircare.html">Haircare</a>
+            
         </nav>
-
-        <section class="Lippies">
-            <h3>Lippies</h3>
-            <ul> 
-                <li> <a href="PowderyMatte.html">Powdery Matte</a></li>
-                <li> <a href="GlossyLiptint.html">Macig Lip Gloss</a></li>
-                <li> <a href="HDTint.html">HD Tint</a></li>                
-            </ul>
         </section>
 
+        <div class="category-grid">
 
-        <section class="Makeup">
-            <h3>Makeup</h3>
-            <ul>
-                <li><a href="Browkit.html">Browkit</a></li>
-                <li><a href="FlawlessCompactPowder.html">Flawless Compact Powder</a></li>
-            </ul>
+            <!-- LIPPIES -->
+
+            <section class="category-card" id="lippies">
+
+                <h3>💄 Lippies</h3>
+
+                <p>Discover your perfect lip color.</p>
+
+                <ul>
+                    <li><a href="PowderyMatte.html">
+                        Powdery Matte
+                    </a></li>
+
+                    <li><a href="GlossyLiptint.html">
+                        Magic Lip Gloss
+                    </a></li>
+
+                    <li><a href="HDTint.html">
+                        HD Tint
+                    </a></li>
+                </ul>
+
+            </section>
+
+            <!-- MAKEUP -->
+
+            <section class="category-card" id="makeup">
+
+                <h3>✨ Makeup</h3>
+
+                <p>Enhance your natural beauty.</p>
+
+                <ul>
+                    <li><a href="Browkit.html">
+                        Browkit
+                    </a></li>
+
+                    <li><a href="FlawlessCompactPowder.html">
+                        Flawless Compact Powder
+                    </a></li>
+                </ul>
+
+            </section>
+
+            <!-- SKINCARE -->
+
+            <section class="category-card" id="skincare">
+
+                <h3>🌸 Skincare</h3>
+
+                <p>Give your skin the care it deserves.</p>
+
+                <ul>
+                    <li><a href="GentleFacialCleanser.html">
+                        Gentle Facial Cleanser
+                    </a></li>
+
+                    <li><a href="HydratingFaceCream.html">
+                        Hydrating Face Cream
+                    </a></li>
+
+                    <li><a href="GlowSerum.html">
+                        Glow Serum
+                    </a></li>
+                </ul>
+
+            </section>
+
+            <!-- HAIRCARE -->
+
+            <section class="category-card" id="haircare">
+
+                <h3>🧴 Haircare</h3>
+
+                <p>Love and care for your hair every day.</p>
+
+                <ul>
+                    <li><a href="NourishingHairShampoo.html">
+                        Nourishing Hair Shampoo
+                    </a></li>
+
+                    <li><a href="SilkyHairConditioner.html">
+                        Silky Hair Conditioner
+                    </a></li>
+                </ul>
+
+            </section>
+
+        </div>
+
+        <!-- COMING SOON -->
+
+        <section class="coming-soon-banner">
+
+            <h3>Something Beautiful is Coming!</h3>
+
+            <p>
+                More exciting beauty essentials are on their way.
+                Stay tuned for our upcoming collections!
+            </p>
+
+            <a href="comingsoon.html">Discover What's Coming</a>
+
         </section>
 
-        <section class="Skincare">
-            <h3>Skincare</h3>
-            <ul>
-                <li><a href="GentleFacialCleanser.html">Gentle Facial Cleanser</a></li>
-                <li><a href="Hydrating Face Cream.html">Hydrating Face Cream</a></li>
-                <li><a href="Glow Serum.html">Glow Serum</a></li>
-            </ul>
-        </section>
+    </main>
 
-        <section class="Haircare">
-            <h3>Haircare</h3>
-            <ul>
-                <li><a href="NourishingHairShampoo.html">Nourishing Hair Shampoo</a></li>
-                <li><a href="SilkyHairConditioner.html">Silky HairConditioner</a></li>
-            </ul>   
-        </section>
-
-        <section class="ComingSoon">
-            <h3>Coming Soon</h3>
-            <p>Check back later for more products!</p>
-        </section>
 
     <footer>
     <h2><b>MARIZAVE Co.</b></h2>
